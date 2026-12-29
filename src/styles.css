@@ -1,0 +1,88 @@
+:root {
+  --garnet: #6b0f2e;
+  --garnet-deep: #4a0a20;
+  --blush: #ffd9c7;
+  --tint: #f8eef0;
+  --ink: #2a141b;
+  --muted: #6d535b;
+  --line: #e3d0d5;
+  --display: 'Bricolage Grotesque Variable', sans-serif;
+  font-family: 'Hanken Grotesk Variable', sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body, h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #e2506a; outline-offset: 3px; }
+.hero :focus-visible { outline-color: var(--blush); }
+
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.section { padding-block: clamp(64px, 10vw, 112px); }
+[id] { scroll-margin-top: 24px; }
+
+h1, h2, h3, dt, .brand { font-family: var(--display); line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 700; letter-spacing: -0.03em; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 700; letter-spacing: -0.02em; }
+h3 { font-size: 1.5rem; font-weight: 650; }
+
+.hero { background: var(--garnet); color: #fff; }
+.nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-block: 20px; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+.nav nav { display: flex; gap: 24px; }
+.nav nav a { padding-block: 8px; text-decoration: none; }
+.nav nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+.hero-body { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: center; padding-block: clamp(40px, 7vw, 88px); }
+.lead { max-width: 34em; margin-block: 24px 32px; font-size: 1.15rem; color: #f7dfe4; }
+.gem { width: 100%; }
+.gem polygon { transition: fill 0.25s; }
+
+.button { display: inline-block; padding: 13px 26px; border: 0; border-radius: 4px; background: var(--garnet); color: #fff; font: inherit; font-weight: 650; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--garnet-deep); }
+.button.light { background: var(--blush); color: var(--garnet-deep); }
+.button.light:hover { background: #fff; }
+
+.facets { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #94405a; }
+.facets a { display: block; padding-block: 22px; font-weight: 600; text-decoration: none; }
+.facets a:hover { color: var(--blush); }
+
+.services { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 64px; margin-top: 48px; }
+.services article { padding-top: 24px; border-top: 2px solid var(--garnet); }
+.services p { margin-block: 12px 16px; max-width: 32em; }
+.services ul { display: flex; flex-wrap: wrap; gap: 4px 20px; color: var(--muted); }
+
+.tint { background: var(--tint); }
+.clients { margin-top: 32px; }
+.clients div { display: grid; grid-template-columns: 1fr 1.3fr; gap: 6px 32px; align-items: baseline; padding-block: 22px; border-bottom: 1px solid var(--line); }
+.clients div:last-child { border-bottom: 0; }
+.clients dt { font-size: 1.4rem; font-weight: 650; color: var(--garnet); }
+
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; align-items: start; }
+.contact p { margin-top: 16px; }
+address { overflow-wrap: anywhere; margin-top: 24px; font-style: normal; font-weight: 600; }
+form { display: grid; gap: 20px; }
+label { display: grid; gap: 6px; font-weight: 600; }
+input, select, textarea { width: 100%; padding: 12px; border: 1px solid #a88a93; border-radius: 4px; background: #fff; color: inherit; font: inherit; font-weight: 400; }
+textarea { resize: vertical; }
+form .button { justify-self: start; }
+
+footer { padding-block: 28px; background: var(--garnet-deep); color: #f7dfe4; }
+
+@media (max-width: 760px) {
+  .hero-body, .services, .contact { grid-template-columns: 1fr; }
+  .hero-body { gap: 40px; }
+  .gem { max-width: 260px; margin-inline: auto; }
+  .facets { grid-template-columns: 1fr 1fr; padding-block: 8px; column-gap: 16px; }
+  .facets a { padding-block: 12px; }
+  .clients div { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .gem polygon { transition: none; }
+}
