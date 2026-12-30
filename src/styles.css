@@ -72,6 +72,7 @@ textarea { resize: vertical; }
 form .button { justify-self: start; }
 
 footer { padding-block: 28px; background: var(--garnet-deep); color: #f7dfe4; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 
 @media (max-width: 760px) {
   .hero-body, .services, .contact { grid-template-columns: 1fr; }

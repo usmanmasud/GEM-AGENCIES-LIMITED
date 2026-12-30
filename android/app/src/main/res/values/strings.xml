@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GEM Agencies</string>
+    <string name="site_url" translatable="false">https://www.gemagencieslimited.com.ng/</string>
+    <string name="email" translatable="false">contact@gemagencieslimited.com.ng</string>
+
+    <string name="email_us">Email us</string>
+    <string name="email_subject">Enquiry from the GEM Agencies app</string>
+    <string name="share">Share</string>
+    <string name="share_text">GEM Agencies Limited: marketing, business development, talent management and digital services. %1$s</string>
+    <string name="offline_title">We can’t load the page</string>
+    <string name="offline_text">Check your internet connection, then try again. You can also email us at %1$s.</string>
+    <string name="retry">Try again</string>
+    <string name="no_email_app">No email app found. We copied our address: %1$s</string>
+    <string name="cannot_open">No app on this phone can open that link.</string>
+</resources>

@@ -95,7 +95,10 @@ export default function App() {
       </main>
 
       <footer>
-        <div className="wrap">© {new Date().getFullYear()} GEM Agencies Limited</div>
+        <div className="wrap">
+          <span>© {new Date().getFullYear()} GEM Agencies Limited</span>
+          <a href="/privacy.html">Privacy policy</a>
+        </div>
       </footer>
     </>
   )
